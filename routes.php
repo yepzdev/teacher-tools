@@ -1,10 +1,14 @@
 <?php
+
 require_once __DIR__ . '/app/controllers/HomeController.php';
+require_once __DIR__ . '/app/controllers/AuthController.php';
 
 // Rutas simples tipo array
 $routes = [
     '' => ['HomeController', 'index'],
-    'home' => ['HomeController', 'index']
+    'home' => ['HomeController', 'index'],
+    'login' => ['AuthController', 'login'],
+    'logout' => ['AuthController', 'logout']
 ];
 
 $request = trim($_GET['url'] ?? '', '/');
